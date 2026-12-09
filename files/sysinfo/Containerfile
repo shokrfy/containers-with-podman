@@ -1,0 +1,11 @@
+# Small image that prints basic info about the container it runs in.
+FROM registry.access.redhat.com/ubi10/ubi-minimal
+
+LABEL org.opencontainers.image.title="sysinfo" \
+      org.opencontainers.image.authors="Ahmed Hossam Al-Shokrfy"
+
+COPY sysinfo.sh /usr/local/bin/sysinfo
+RUN chmod 755 /usr/local/bin/sysinfo
+
+USER 1001
+CMD ["/usr/local/bin/sysinfo"]
