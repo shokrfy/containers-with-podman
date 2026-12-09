@@ -1,0 +1,16 @@
+# ~/.config/containers/systemd/web.container
+# Rootless Apache managed by systemd through Quadlet.
+[Unit]
+Description=Lab web server (rootless Podman)
+
+[Container]
+ContainerName=web-quadlet
+Image=registry.access.redhat.com/ubi10/httpd-24
+PublishPort=8082:8080
+Volume=%h/site:/var/www/html:Z
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
