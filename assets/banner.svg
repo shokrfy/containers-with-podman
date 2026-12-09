@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#10172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.25" r="0.65">
+      <stop offset="0" stop-color="#892ca0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#892ca0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <!-- stacked container boxes -->
+  <g transform="translate(790,40)">
+    <g stroke-width="2">
+      <rect x="0" y="150" width="330" height="56" rx="10" fill="#1b2340" stroke="#3b4a7a"/>
+      <text x="18" y="184" fill="#9fb2e8" font-family="Consolas, monospace" font-size="15">kernel · shared with the host</text>
+      <rect x="0" y="82" width="155" height="56" rx="10" fill="#2a1840" stroke="#892ca0"/>
+      <text x="16" y="108" fill="#e3b8f0" font-family="Consolas, monospace" font-size="14">web-quadlet</text>
+      <text x="16" y="127" fill="#9a8aa8" font-family="Consolas, monospace" font-size="12">httpd · uid 1001</text>
+      <rect x="175" y="82" width="155" height="56" rx="10" fill="#2a1840" stroke="#892ca0"/>
+      <text x="191" y="108" fill="#e3b8f0" font-family="Consolas, monospace" font-size="14">sysinfo:1.0</text>
+      <text x="191" y="127" fill="#9a8aa8" font-family="Consolas, monospace" font-size="12">ubi-minimal</text>
+      <rect x="0" y="14" width="330" height="56" rx="10" fill="#14281f" stroke="#2ea44f"/>
+      <text x="18" y="40" fill="#8be0a4" font-family="Consolas, monospace" font-size="14">pod: app</text>
+      <text x="18" y="59" fill="#7d9a88" font-family="Consolas, monospace" font-size="12">infra + app-web · localhost:8080</text>
+    </g>
+  </g>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="88" fill="#c27bd6" font-size="18" font-weight="600" letter-spacing="3">ROOTLESS · DAEMONLESS · RHEL 10</text>
+    <text x="58" y="150" fill="#ffffff" font-size="54" font-weight="700">Containers with Podman</text>
+    <text x="60" y="194" fill="#c9d1d9" font-size="24" font-weight="300">From first run to systemd services, tested on a real lab</text>
+    <g font-size="14" font-weight="600">
+      <rect x="60" y="226" width="90" height="28" rx="14" fill="#892ca0" fill-opacity="0.18" stroke="#892ca0" stroke-opacity="0.7"/>
+      <text x="105" y="245" fill="#e3b8f0" text-anchor="middle">rootless</text>
+      <rect x="160" y="226" width="110" height="28" rx="14" fill="#e9ad0c" fill-opacity="0.12" stroke="#e9ad0c" stroke-opacity="0.55"/>
+      <text x="215" y="245" fill="#f3cd6b" text-anchor="middle">SELinux :Z</text>
+      <rect x="280" y="226" width="86" height="28" rx="14" fill="#33c7de" fill-opacity="0.12" stroke="#33c7de" stroke-opacity="0.5"/>
+      <text x="323" y="245" fill="#7fdcec" text-anchor="middle">Quadlet</text>
+      <rect x="376" y="226" width="64" height="28" rx="14" fill="#33da7a" fill-opacity="0.12" stroke="#33da7a" stroke-opacity="0.5"/>
+      <text x="408" y="245" fill="#7ee8a6" text-anchor="middle">pods</text>
+    </g>
+  </g>
+</svg>
